@@ -1,0 +1,18 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "My first blog",
+      "content": "Hello, this is my first post.",
+      "image": "",
+      "video": ""
+    },
+    {
+      "title": "me",
+      "content": "I hate myself..............",
+      "image": "https://picsum.photos/id/237/600/400",
+      "video": "",
+      "id": 2
+    }
+  ]
+}
